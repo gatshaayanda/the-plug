@@ -16,7 +16,7 @@ service cloud.firestore {
         && request.auth.token.email is string
         && request.auth.token.email_verified == true
         && request.auth.token.firebase.sign_in_provider == 'google.com'
-        && request.auth.token.email in ['frankchiwanga@yahoo.com', 'gatshaayanda@gmail.com'];
+        && request.auth.token.email in ['frankchiwanga@yahoo.com', 'frankchiwanga@gmail.com', 'gatshaayanda@gmail.com'];
     }
 
     function isAdmin() {
