@@ -8,6 +8,7 @@ export const dynamic = "force-dynamic";
 
 const APPROVED_ADMIN_EMAILS = new Set([
   "frankchiwanga@yahoo.com",
+  "frankchiwanga@gmail.com",
   "gatshaayanda@gmail.com",
 ]);
 
